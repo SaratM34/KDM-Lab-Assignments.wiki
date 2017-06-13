@@ -14,6 +14,9 @@
 
 * Created a Scala Project:
 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/create.PNG)
+
+
 * Added libraries to SBT.
 
 **2) Create a Pycharm Project**
