@@ -12,11 +12,11 @@
 ### Screenshots:
 **1) Create a Scala Project**<br />
 * Created a Scala Project:
-* Added libraries to SBT.
+* Added libraries to SBT.<br />
 **2) Create a Pycharm Project**<br />
 * Created a Pycharm Project
-* Added libraries to python interpreter.
-**3)Create a Github Account**<br />
+* Added libraries to python interpreter.<br />
+**3)Create a Github Account**
 *Created a Github Account<br />
 *4)Create a ZenHub Account<br />
 *Created ZenHub Tool Account<br />
