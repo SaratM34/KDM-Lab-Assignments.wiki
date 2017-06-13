@@ -12,26 +12,26 @@
 ### Screenshots:
 **1) Create a Scala Project**
 
-* Created a Scala Project:
+* **Created a Scala Project:** Created a Scala project in Intellij.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/create.PNG)
 
 
-* Added libraries to SBT.
+* **Added libraries to SBT:** Added the StanfordCoreNlp libraries to SBT and used in the project for processing NLP tasks.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/library1.PNG)
 
-*Library Import
+* **Library Import:** Imported the StanfordCoreNlp libraries to project and also imported required java libraries.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/library2.PNG)
 
 **2) Create a Pycharm Project**
 
-* Created a Pycharm Project
+* **Created a Pycharm Project:** Created a python project using PyCharm.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/py1.PNG)
 
-* Added libraries to python interpreter.
+* **Added libraries to python interpreter:** Added required librares: NLTK, Numpy, NLTK_data and imported them into project.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/librimpot.PNG)
 
@@ -40,6 +40,8 @@
 * Created a Github Account named "SaratM34" and created two repositories "KDM-Lab-Assignments", "CS5560-KDM-Final-Project" and cloned the repositories to my local machine.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/git1.PNG)
+
+* Cloned the repositories to local machine.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/git2.PNG)
 
