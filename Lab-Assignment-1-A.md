@@ -24,8 +24,8 @@
 
 **3)Create a Github Account**
 
-*Created a Github Account
+* Created a Github Account
 
 **4)Create a ZenHub Account**
 
-*Created ZenHub Tool Account
+* Created ZenHub Tool Account
