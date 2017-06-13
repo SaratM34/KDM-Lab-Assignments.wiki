@@ -47,26 +47,26 @@
 
 **4)Create a ZenHub Account**
 
-* Created ZenHub Tool Account and created 9 tasks.
+* **Created ZenHub Tool Account and created 9 tasks.**
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/9issue.PNG)
 
-* Created 3 iterations for the created 9 tasks.
+* **Created 3 iterations for the created 9 tasks.**
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/milestoness.PNG)
 
-* Created a board
+* **Created a board**
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/boards.PNG)
 
-* Analytics graph for Iteration 1
+* **Analytics graph for Iteration 1**
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/mile1g.PNG)
 
-* Analytics graph for Iteration 2
+* **Analytics graph for Iteration 2**
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/mile2g.PNG)
 
-* Analytics graph for Iteration 3
+* **Analytics graph for Iteration 3**
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201A/Documentation/mile3g.PNG)
