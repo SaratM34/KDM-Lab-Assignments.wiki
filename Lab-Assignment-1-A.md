@@ -24,7 +24,7 @@
 
 **3)Create a Github Account**
 
-* Created a Github Account
+* Created a Github Account named "SaratM34" and created two repositories "KDM-Lab-Assignments", "CS5560-KDM-Final-Project" and cloned the repositories to my local machine.
 
 **4)Create a ZenHub Account**
 
