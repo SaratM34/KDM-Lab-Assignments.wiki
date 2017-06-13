@@ -19,12 +19,13 @@
 **2) Create a Pycharm Project**
 
 * Created a Pycharm Project
+
 * Added libraries to python interpreter.
 
 **3)Create a Github Account**
 
 *Created a Github Account
 
-*4)Create a ZenHub Account
+**4)Create a ZenHub Account**
 
 *Created ZenHub Tool Account
