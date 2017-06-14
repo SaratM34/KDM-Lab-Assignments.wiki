@@ -39,7 +39,7 @@
 
 * As it is a single sentence Co-reference resolution cannot be generated.
 
-### The little bear saw the fine fat trout in the rocky brook.
+### b)The little bear saw the fine fat trout in the rocky brook.
 
 ### Part-Of-Speech (POS) tagger
 
