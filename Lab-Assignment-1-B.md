@@ -107,9 +107,11 @@
 
 ## 3) Create a simple question answering system as an extension of the dataset and tasks done in (2).
 
-**Input:** I given a dataset as input and created some questions based on the text in the dataset. I have given two files as input to the program one questions file and one story file i.e the dataset. The program runs the question file takes each question process it based on the dataset given and gives the answer. I have created a total of 9 questions (What, Where, Who). And prints no answer if answer not found. The program returns person name for Who question, location name for where and information for the What question based on the given dataset.
+**Steps:** I given a datasets(Politics, Entertainment and Sports) as input and created some questions based on the text in the dataset. I have given two files as input to the program one questions file and one story file i.e the dataset. The program runs the question file takes each question process it based on the dataset given and gives the answer. I have created a total of 9 questions (What, Where, Who). And prints no answer if answer not found. The program returns person name for Who question, location name for where and information for the What question based on the given dataset.
 
 **Output:** 
+
+* In the below screenshots QuesstionID is the questions and Answer is retrieved by processing the given dataset based on the question.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%201B/Documentation/q1.PNG)
 
