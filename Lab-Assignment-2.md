@@ -14,9 +14,26 @@
 
 **Task 1**: Map vs FlatMap
 
+* Map
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/1a.PNG)
+
+* FlatMap
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/1aa.PNG)
+
+* Map
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/2a.PNG)
+
+* FlatMap
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/2aa.PNG)
+
 **Task 2**: Map Reduce
 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/3a.PNG)
+
+
 **Task 3**: Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/3b.PNG)
 
 **2) Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).**
 
