@@ -14,16 +14,20 @@
 
 **Task 1**: Map vs FlatMap
 
-* Map
+* **Map**
+
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/1a.PNG)
 
-* FlatMap
+* **FlatMap**
+
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/1aa.PNG)
 
-* Map
+* **Map**
+
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/2a.PNG)
 
-* FlatMap
+* **FlatMap**
+
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/2aa.PNG)
 
 **Task 2**: Map Reduce
