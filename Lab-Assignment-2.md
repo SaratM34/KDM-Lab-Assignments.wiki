@@ -4,7 +4,7 @@
 
 **Objective:** The objective of this lab is to Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
-### In Class Questions:
+## In Class Questions:
 
 **1 ) Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.**
 
@@ -26,7 +26,7 @@
 
 * c) Use 1 (c) diagram to guide the rest of the task.
 
-### Take Home Question:
+## Take Home Question:
 
 **3.Take home QuestionCreate a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.**
 
