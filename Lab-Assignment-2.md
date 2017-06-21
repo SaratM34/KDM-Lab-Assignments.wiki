@@ -41,15 +41,78 @@
 
 **2) Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).**
 
-* a) Write a function Fin Java using CoreNLP to extract Lemmatized Words
- 
-* b) Call the function F from a SparkTransformationfunction
+* **a) Write a function F in Java using CoreNLP to extract Lemmatized Words**
 
-* c) Use 1 (c) diagram to guide the rest of the task.
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/javalemmfunc.PNG)
+ 
+* **b) Call the function F from a SparkTransformationfunction**
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/Capture.PNG)
+
+* **Output after running the lemmatize function and using spark tranformations:** The following screen shot is the output that grouped each word by the starting letter of its lemmatized word.
+
+![(https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/cogrp.PNG)
+
 
 ## Take Home Question:
 
-**3.Take home QuestionCreate a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.**
+**Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.**
+
+* Reading dataset using Spark methods:
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/saprkcall.PNG)
+
+* Processing dataset using spark’s transformation and actions to call the coreNLP function
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/corenlp.PNG)
+
+* CoreNLP output using spark transformations and actions
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/pnercor.PNG)
+
+
+**Question answering using atleast two spark transformations and actions**
+
+* Used spark transformations Map, filter, flatmap to map the words to their letters and filter to filter out the entities and flatmap to map items into a single entity. Used spark actions collect count, take to count the number of entities and take particular elements from the processed dataset.
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/act1.PNG)
+
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/act2.PNG)
+
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/act3.PNG)
+
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/act4.PNG)
+
+
+* Question 1
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/1q.PNG)
+
+* Question 2
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/2q.PNG)
+
+* Question 3
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/3q.PNG)
+
+* Question 4
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/5q.PNG)
+
+* Question 5
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/4q.PNG)
+
+
+
+
+
+
+
 
 
 
