@@ -6,7 +6,7 @@
 
 ## In Class Questions:
 
-**1 ) Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.**
+**1) Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.**
 
 **Input:** 
 * The dog saw John in the park
@@ -51,10 +51,10 @@
 
 * **Output after running the lemmatize function and using spark tranformations:** The following screen shot is the output that grouped each word by the starting letter of its lemmatized word.
 
-![(https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/cogrp.PNG)
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/cogrp.PNG)
 
 
-## Take Home Question:
+## 3) Take Home Question:
 
 **Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.**
 
@@ -71,7 +71,9 @@
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%202/Documentation/pnercor.PNG)
 
 
-**Question answering using atleast two spark transformations and actions**
+
+
+### Question answering using atleast two spark transformations and actions
 
 * Used spark transformations Map, filter, flatmap to map the words to their letters and filter to filter out the entities and flatmap to map items into a single entity. Used spark actions collect count, take to count the number of entities and take particular elements from the processed dataset.
 
