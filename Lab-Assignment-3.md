@@ -88,6 +88,12 @@ c.Find out the top TF-IDF words for the n-gram based input.<br />
 
 **Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)**
 
+* Map-Reduce Diagram for the TF-IDF 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/tfidfil.PNG)
+
+* Map-Reduce Diagram for the W2V
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/w2vin.PNG)
+
 **Question 2:**
 
 Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words <br />
@@ -100,10 +106,44 @@ Compare the results from (a) , (b) and (c)<br />
 
 **Answer:**
 
+* Reading DataSet:
+
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/readdataset.PNG)
 
-![]()
+* Top TF-IDF Words: 
 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/toptfidf.PNG)
+
+* Finding W2V synonyms for Top TF-IDF words without CoreNLP:
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/w2v1.PNG)
+
+* **b.Try with Lemmatization**
+
+**Answer:**
+
+
+* Top TF-IDF Words: 
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/toptfidf.PNG)
+
+* Finding W2V synonyms for Top TF-IDF words with lemmatization:
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/w2v2.PNG)
+
+
+* **c.Try with NGrams.:**
+
+**Answer**
+
+
+* Top TF-IDF Words: 
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/toptfidf.PNG)
+
+* Finding W2V synonyms for Top TF-IDF words with N-grams:
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/w2v3.PNG)
 
 
 
