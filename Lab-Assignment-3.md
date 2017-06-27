@@ -98,47 +98,11 @@ Compare the results from (a) , (b) and (c)<br />
 
 **a. Try without NLP**: The below are the WORD2VEC(W2V) synonyms for the Top TF-IDF words.
 
+**Answer:**
 
-* two 1.9126392088428794 <br />
-* six 1.910701404166944 <br />
-* n 1.9094494036002951 <br />
-* nine 1.9085074239682798 <br />
-* one 1.8962001992592157 <br />
-* october 1.8945428959530835 <br />
-* eight 1.8939170080549181 <br />
-* five 1.889740653533433 <br />
-* made 1.8882809228190218 <br />
-* was 1.871612967388881 <br />
-* republican 1.869231881334693 <br />
-* philosophy 1.8652442414536365 <br />
-* kingdom 1.8606948780427306 <br />
-* including 1.859287877683855 <br />
-* following 1.8565992867784413 <br />
-* various 1.8537129515501112 <br />
-* spanish 1.850562020689932 <br />
-* seven 1.8453014496182791 <br />
-* communists 1.8441279683748084 <br />
-* revolution 1.8395381055619828 <br />
-* led 1.8371895584479472 <br />
-* power 1.8368654456171971 <br />
-* its 1.8361580978610614 <br />
-* votes 1.8333618384855856 <br />
-* supported 1.8326800455097103 <br />
-* against 1.8302151076998623 <br />
-* four 1.82985956788537 <br />
-* fascists 1.8296103859155664 <br />
-* government 1.8237139712658568 <br />
-* us 1.8216496997506109 <br />
-* spain 1.8215398553801743 <br />
-* political 1.8199749429831453 <br />
-* european 1.8193266318240002 <br />
-* free 1.8190091633121401 <br />
-* bolsheviks 1.817043505035296 <br />
-* communist 1.8144833741752804 <br />
-* france 1.8136376633778686 <br />
-* post 1.8117528557278524 <br />
-* three 1.811249165492607 <br />
-* january 1.8082786231683317 <br />
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%203/Documentation/readdataset.PNG)
+
+![]()
 
 
 
