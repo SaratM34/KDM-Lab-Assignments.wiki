@@ -16,13 +16,13 @@
    * iv.Data=>NLP=>StopWord=>TFIDF=>LDA<br />
 * Report your insights on each of the task.
 
-**a.Extract Triplets using OpenIE**
+**a.Extract Triplets using OpenIE** The following is the output of triplets extracted after using OpenIE.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/openieprog.PNG)
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/openieop.PNG)
 
-**b.Extract Semantic Meaning using ConceptNet**
+**b.Extract Semantic Meaning using ConceptNet** The following is the spark program and related output after running ConceptIE.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/concept1.PNG)
 
@@ -32,7 +32,7 @@
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/Conceptop2.PNG)
 
-**c.Extract Synonyms using WordNet**
+**c.Extract Synonyms using WordNet** The following is the spark program and corresponding synonyms output using WordNet.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/wordnet1.PNG)
 
@@ -43,30 +43,30 @@
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/wordnetop2.PNG)
 
 
-**d.Group the Data into LDA in below given pipeline and compare results**<br />
+**d.Group the Data into LDA in below given pipeline and compare results**<br /> 
    * i.Data=>LDA<br />
    * ii.Data=> NLP =>LDA<br />
    * iii.Data=>NLP=>StopWord=>LDA<br />
    * iv.Data=>NLP=>StopWord=>TFIDF=>LDA<br />
 
-**i.Data=>LDA**
+**i.Data=>LDA** Output after applying data for LDA.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/ldaop1.PNG)
 
-**ii.Data=> NLP =>LDA**
+**ii.Data=> NLP =>LDA** Output after processing the data with NLP and giving data to LDA.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/ldanlp.PNG)
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/ldaop2.PNG)
 
-**iii.Data=>NLP=>StopWord=>LDA**
+**iii.Data=>NLP=>StopWord=>LDA** Output after processing the data with NLP, StopWord and giving data to LDA.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/ldastw.PNG)
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/ldaop3.PNG)
 
 
-**iv.Data=>NLP=>StopWord=>TFIDF=>LDA**
+**iv.Data=>NLP=>StopWord=>TFIDF=>LDA** Output after processing the data with NLP, StopWord, TFIDF and giving data to LDA.
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%204/Documentation/ldatfidf.PNG)
 
@@ -91,6 +91,8 @@
 * c.Use WordNet and LDA to enhance the answers and reformulate or group questions <br />
 * Question Answering system should be able to enrich the questions and answers based OpenIE, WordNet and LDA approaches. Use the diagram to guide you.<br />
 
+
+**Question Answering with OpenIE, ConceptNet, WordNet, LDA**
 
 The question answering system has been extended using OpenIE, ConceptNet, WordNet, LDA. Using these features the question answering system has been much more accurate than before. As we used OpenIE it brings the relation among the different sets of tuples in the document so it is easy to retrieve answers and also the system used ConceptNet to retrieve their semantic meaning which will help while processing "What" type questions. Also, used wordnet which will help in finding synonyms which helped while processing answers. Also, used LDA which will bring up related terms from different documents. Using all these enriched the questions and answers thereby the systems gives much more accurate data.
 
