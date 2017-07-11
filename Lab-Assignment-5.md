@@ -75,9 +75,10 @@
 3) FV3: Data => TFIDF  => Feature Vector
 
 * Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
-1)Random Forest 
-2)Naïve Bayes 
-3)Decision Tree
+
+1) Random Forest 
+2) Naïve Bayes 
+3) Decision Tree
 
 * Report your insights on each of the task.
 
