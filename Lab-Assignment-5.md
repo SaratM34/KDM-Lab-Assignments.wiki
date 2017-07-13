@@ -87,7 +87,9 @@
 
 1) Random Forest 
 
-![]()
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%205/Documentation/yahookmeans.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%205/Documentation/ykmeanop.PNG)
 
 2) Naïve Bayes 
 
