@@ -71,14 +71,32 @@
 
 * Report on the results on the different Feature Vectors used in classification on your questions/answers datasets
 1) FV1: Data => NLP => TF==> Feature Vector
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%205/Documentation/rf1.PNG)
+
 2) FV2: Data => NLP => TFIDF => Feature Vector
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%205/Documentation/nb.PNG)
+
 3) FV3: Data => TFIDF  => Feature Vector
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%205/Documentation/DT.PNG)
+
 
 * Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
 
 1) Random Forest 
+
+![]()
+
 2) Naïve Bayes 
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%205/Documentation/nb.PNG)
+
 3) Decision Tree
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%205/Documentation/DT.PNG)
+
 
 * Report your insights on each of the task.
 
