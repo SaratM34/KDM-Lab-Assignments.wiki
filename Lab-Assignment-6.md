@@ -46,7 +46,7 @@
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/final.PNG)
 
 
-###Take home Question:
+### Take home Question:
 
 **i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from** 
 
