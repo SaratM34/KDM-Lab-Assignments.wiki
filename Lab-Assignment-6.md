@@ -52,21 +52,31 @@
 
 * **Your own data**
 
-![]()
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/owndataset.PNG)
 
 * **Yahoo! Answer data (The training data contains 2,698 questions, already labeled with one of the following 7 categories. The test data contains 1,874 questions that are unlabeled).**
 
-![]()
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/yahhoset.PNG)
 
 
 **ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it.**
 
-![]()
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/obpdponto.PNG)
 
 
 **iii.Formulate 5 valid and informative queries and execute them. Report the results**
 
-![]()
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/ownsparql1.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/ownsparql2.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/ownsparql3.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/yagsparql1.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/yahhsparql2.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/yahhsparql3.PNG)
 
 
 
