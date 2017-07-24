@@ -9,11 +9,21 @@ Generate a knowledge graph (ontology learning) as explained in tutorial in the f
 
 * **Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at least 5 classes:**
 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/5indivi.PNG)
+
 * **Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties):**
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/addobjectp.PNG)
 
 * **Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances):**
 
+Talks held on Gibraltar's future.Two days of talks on the future of Gibraltar begin at Jack Straw's country residence later on Wednesday.Officials at the two-day summit at the foreign secretary's official Kent house, Chevening, will plan a new forum on the Rock's future. In October, Mr Straw and his Spanish counterpart Miguel Moratinos agreed to establish a 
+body that would give Gibraltarians a voice in their future. Most Gibraltarians said in a referendum they wanted to remain British. Gibraltar's Chief Minister Peter Caruana will represent the British citizens living on the Rock, while Britain's Europe Director Dominick Chilcott will represent the UK. Madrid is being represented by Spain's director general for Europe, Jose Maria Pons. The initiative follows Spain's socialist government's decision to put its long-standing sovereignty ambitions on hold. Gibraltarians rejected plans for the Rock's sovereignty to be shared between Britain and Spain in a referendum organised by Gibraltar government.
+
+
 * **Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program:**
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/final.PNG)
 
 * **Design at least 5 questions and  execute the DL queries with your new knowledge graph:**
 
@@ -32,4 +42,13 @@ c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled
 * With Yahoo Dataset
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/yahhoset.PNG)
+
+
+**ii. Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your ontology:**
+
+**iii. Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results:**
+
+**iv. Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories):**
+
+
 
