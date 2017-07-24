@@ -28,6 +28,8 @@ body that would give Gibraltarians a voice in their future. Most Gibraltarians s
 * **Design at least 5 questions and  execute the DL queries with your new knowledge graph:**
 
 
+
+
 ### Take Home Question:
 
 **i.Design your own ontology (classes, hierarchy, object and data properties) based on two datasets from the following datasets<br />
