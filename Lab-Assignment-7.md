@@ -23,6 +23,8 @@ body that would give Gibraltarians a voice in their future. Most Gibraltarians s
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/final.PNG)
 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/tripletsPNG.PNG)
+
 * **Design at least 5 questions and  execute the DL queries with your new knowledge graph:**
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/dl1.PNG)
@@ -53,6 +55,8 @@ c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled
 
 
 **ii. Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your ontology:** created a set of individuals and  triplets from your dataset based on classes
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/tripletsPNG.PNG)
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/obpdponto.PNG)
 
