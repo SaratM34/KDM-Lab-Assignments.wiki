@@ -1,13 +1,11 @@
-**Name:** Mudunuri Sri Sai Sarat Chandra Varma
+**Name:** Mudunuri Sri Sai Sarat Chandra Varma <br />
 **Class ID:** 14
 
-**Objective:** The Objective of this lab is to 
-
-Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner and Design your own ontology (classes, hierarchy, object and data properties) based on two dataset.
+**Objective:** The Objective of this lab is to Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner and Design your own ontology (classes, hierarchy, object and data properties) based on two dataset.
 
 ### In Class Question:
 
-* **Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at least 5 classes:**
+* **Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at least 5 classes:** Created a class hierarchy with atleast 5 classes
 
 ![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/5indivi.PNG)
 
@@ -48,9 +46,24 @@ c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled
 
 **ii. Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your ontology:**
 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%206/Documentation/obpdponto.PNG)
+
 **iii. Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results:**
 
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/icdl's.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/nxt5.PNG)
+
+
 **iv. Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories):**
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/DT.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/rf1.PNG)
+
+![](https://github.com/SaratM34/KDM-Lab-Assignments/blob/master/Lab%20Assignments/Lab%20Assignment%207/Documentation/nb.PNG)
+
+
 
 
 
